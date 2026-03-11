@@ -48,42 +48,42 @@ export default function ProductsPage() {
               id: "ring-001",
               name: "Diamond Solitaire Ring",
               price: "$2,500",
-              imageSrc: "http://img.b2bpic.net/free-photo/closeup-diamond-ring_53876-33672.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/closeup-diamond-ring_53876-33672.jpg?_wi=2",
               imageAlt: "Diamond solitaire engagement ring",
             },
             {
               id: "ring-002",
               name: "Gold Emerald Ring",
               price: "$1,800",
-              imageSrc: "http://img.b2bpic.net/free-photo/wedding-ring-plants-arrangement_23-2148966268.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/wedding-ring-plants-arrangement_23-2148966268.jpg?_wi=2",
               imageAlt: "18k gold ring with emerald stone",
             },
             {
               id: "ring-003",
               name: "Rose Gold Band",
               price: "$950",
-              imageSrc: "http://img.b2bpic.net/free-photo/three-boxes-with-engagement-rings-stand-beige-table_8353-7350.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/three-boxes-with-engagement-rings-stand-beige-table_8353-7350.jpg?_wi=2",
               imageAlt: "Rose gold wedding band",
             },
             {
               id: "necklace-001",
               name: "Pearl Pendant Necklace",
               price: "$1,200",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-woman-holding-pink-muffin_329181-2132.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-woman-holding-pink-muffin_329181-2132.jpg?_wi=2",
               imageAlt: "Elegant pearl pendant on gold chain",
             },
             {
               id: "necklace-002",
               name: "Diamond Cluster Necklace",
               price: "$3,200",
-              imageSrc: "http://img.b2bpic.net/free-photo/wedding-glass-precious-gold-luxury-golden_1400-35.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/wedding-glass-precious-gold-luxury-golden_1400-35.jpg?_wi=2",
               imageAlt: "Diamond cluster pendant necklace",
             },
             {
               id: "necklace-003",
               name: "Sapphire Gold Necklace",
               price: "$1,600",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-vintage-necklace-tarot-cards_23-2148229268.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-vintage-necklace-tarot-cards_23-2148229268.jpg?_wi=2",
               imageAlt: "Sapphire and gold necklace",
             },
           ]}
@@ -101,7 +101,7 @@ export default function ProductsPage() {
             {
               title: "Exquisite Rings",
               description: "Stunning engagement and cocktail rings crafted with precision and excellence",
-              imageSrc: "http://img.b2bpic.net/free-photo/still-life-object_1122-1918.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/still-life-object_1122-1918.jpg?_wi=2",
               imageAlt: "Luxury ring collection",
               buttonIcon: ArrowRight,
               buttonHref: "/products",
@@ -109,7 +109,7 @@ export default function ProductsPage() {
             {
               title: "Elegant Necklaces",
               description: "Sophisticated necklaces perfect for any occasion and personal style",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-female-talking-phone_23-2148360121.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-female-talking-phone_23-2148360121.jpg?_wi=2",
               imageAlt: "Elegant necklace collection",
               buttonIcon: ArrowRight,
               buttonHref: "/products",
@@ -117,7 +117,7 @@ export default function ProductsPage() {
             {
               title: "Custom Designs",
               description: "Personalized jewelry tailored to your unique vision and preferences",
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-jeweler-making-jewellery_23-2150931474.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-jeweler-making-jewellery_23-2150931474.jpg?_wi=2",
               imageAlt: "Custom jewelry design",
               buttonIcon: ArrowRight,
               buttonHref: "/contact",
@@ -141,7 +141,7 @@ export default function ProductsPage() {
               name: "Sarah Mitchell",
               role: "Bride",
               testimonial: "Absolutely breathtaking engagement ring with exceptional craftsmanship and attention to detail.",
-              imageSrc: "http://img.b2bpic.net/free-photo/sassy-blond-young-woman-stylish-luxury-silver-dress-winking-take-things-control-show-okay-no-problem-gesture-make-ok-sign-like-awesome-party-praise-excellent-effort-red-background_1258-307981.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/sassy-blond-young-woman-stylish-luxury-silver-dress-winking-take-things-control-show-okay-no-problem-gesture-make-ok-sign-like-awesome-party-praise-excellent-effort-red-background_1258-307981.jpg?_wi=2",
               imageAlt: "Sarah Mitchell",
             },
             {
@@ -149,7 +149,7 @@ export default function ProductsPage() {
               name: "James Chen",
               role: "Groom",
               testimonial: "Found the perfect anniversary piece with the help of their knowledgeable and friendly team.",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-confident-stylish-hipster-lambersexual-model-sexy-modern-man-dressed-elegant-black-suit-fashion-male-posing-studio-dark-background_158538-21659.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-confident-stylish-hipster-lambersexual-model-sexy-modern-man-dressed-elegant-black-suit-fashion-male-posing-studio-dark-background_158538-21659.jpg?_wi=2",
               imageAlt: "James Chen",
             },
             {
@@ -157,7 +157,7 @@ export default function ProductsPage() {
               name: "Emily Rodriguez",
               role: "Jewelry Collector",
               testimonial: "Every masterpiece from Syrian Store is exceptional in quality, elegance, and service.",
-              imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-with-blonde-hair-stylish-white-dress-sits-luxurious-sofa_132075-8134.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-with-blonde-hair-stylish-white-dress-sits-luxurious-sofa_132075-8134.jpg?_wi=2",
               imageAlt: "Emily Rodriguez",
             },
           ]}
@@ -170,7 +170,7 @@ export default function ProductsPage() {
       {/* Footer */}
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/view-luxurious-golden-ring-felt-jewelry-display_23-2150329667.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/view-luxurious-golden-ring-felt-jewelry-display_23-2150329667.jpg?_wi=2"
           imageAlt="Luxurious jewelry detail"
           logoText="Syrian Store"
           copyrightText="© 2025 Syrian Store. All rights reserved."
