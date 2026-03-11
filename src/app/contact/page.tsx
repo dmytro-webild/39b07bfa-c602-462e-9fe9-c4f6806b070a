@@ -113,7 +113,7 @@ export default function ContactPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/view-luxurious-golden-ring-felt-jewelry-display_23-2150329667.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/view-luxurious-golden-ring-felt-jewelry-display_23-2150329667.jpg?_wi=4"
           imageAlt="Luxury jewelry detail with gemstones gold"
           logoText="Syrian Store"
           copyrightText="© 2025 Syrian Store. All rights reserved."
